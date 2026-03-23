@@ -1,0 +1,5 @@
+{
+  "name": "Medical Bill Generator",
+  "description": "A simple, framework-free medical bill generator with GST calculations and print support.",
+  "requestFramePermissions": []
+}
